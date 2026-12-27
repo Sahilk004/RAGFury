@@ -1,0 +1,42 @@
+[project]
+name = "ragdemo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+
+dependencies = [
+    "beautifulsoup4>=4.13.4",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.27",
+    "langgraph>=0.6.5",
+    "pydantic>=2.11.7",
+    "pypdf>=6.0.0",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.4",
+    "langchain-groq",
+    "redis>=8.1.0",
+    "fastapi>=0.141.1",
+    "uvicorn[standard]>=0.52.3",
+    "jsonpatch==1.33",
+    "mem0ai>=2.0.18",
+    "google-genai>=2.18.1",
+    "langgraph-checkpoint-postgres",
+    "psycopg[binary,pool]",
+    "nltk>=3.10.3",
+    "langsmith",
+    "nemoguardrails>=0.24.0",
+    "rq>=2.11.0",
+    "qdrant-client>=1.19.0",
+    "jsonpointer>=3.0.0",
+    "streamlit>=1.63.0",
+]
+
+[dependency-groups]
+dev = [
+    "deepeval>=4.2.2",
+    "langchain-openai>=1.6.2",
+    "pytest>=9.1.1",
+    "pytest-asyncio>=1.4.0",
+    "ruff>=0.16.5",
+]
